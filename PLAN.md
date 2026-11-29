@@ -526,7 +526,7 @@ physics plus simulation-specific features.
   / 155 have an IRC-safe best observable; p = 1). No additive examples exist.
   **Reading:** at the level of single particle tokens, no blocks.7 latent treats
   an exact collinear split as additive, so none behaves like a per-particle term
-  of an IRC-safe sum; this agrees with the WP3d population result (98-100%
+  of an IRC-safe sum; this agrees with the WP3d population result (97-100% [corrected 2026-11-29 from '98-100%', see WP3d above]
   unsafe-like). The random-init model, which has no learned pT dependence, keeps a
   few latents nearly unchanged on the halves (copying). Tables in
   `runs/irc_tokens/` (rules.json, population.csv, latents_kin.csv, meta.json).

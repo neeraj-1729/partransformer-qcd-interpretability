@@ -19,12 +19,13 @@ fail. Decision rules were fixed before the corresponding results existed.
   designs of the concept-level and follow-up studies (WP3b-WP3i): perturbations,
   nulls, controls, thresholds and decision rules. Section 4 also records the
   results.
-- `DECISIONS.md`: dated decision log. Every implementation choice and every
-  amendment is logged there, before the full run it applies to; smoke-test
-  outcomes and job numbers are recorded with each study.
+- `DECISIONS.md`: dated decision log of implementation choices, amendments,
+  smoke-test outcomes and job numbers for each study.
 
 The paper's Appendix A summarises the timeline and lists every post-hoc
-amendment and disclosure.
+amendment and disclosure. Commit hashes quoted in `PLAN.md` and `DECISIONS.md`
+refer to the private development repository; this archive is a snapshot of
+its final state (code, plan, log and result tables).
 
 ## Installation
 
