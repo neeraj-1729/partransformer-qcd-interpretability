@@ -1,0 +1,55 @@
+{
+ "validated": 0.8595,
+ "n_jets": 30000,
+ "per_file": {
+  "HToBB_120": {
+   "file_jet": 0.9226666666666666,
+   "constituent_axis": 0.9226666666666666
+  },
+  "HToCC_122": {
+   "file_jet": 0.8433333333333334,
+   "constituent_axis": 0.844
+  },
+  "HToGG_124": {
+   "file_jet": 0.7843333333333333,
+   "constituent_axis": 0.7846666666666666
+  },
+  "HToWW2Q1L_121": {
+   "file_jet": 0.9816666666666667,
+   "constituent_axis": 0.9816666666666667
+  },
+  "HToWW4Q_121": {
+   "file_jet": 0.8533333333333334,
+   "constituent_axis": 0.854
+  },
+  "TTBar_121": {
+   "file_jet": 0.9616666666666667,
+   "constituent_axis": 0.9616666666666667
+  },
+  "TTBarLep_124": {
+   "file_jet": 0.984,
+   "constituent_axis": 0.984
+  },
+  "WToQQ_124": {
+   "file_jet": 0.7966666666666666,
+   "constituent_axis": 0.7966666666666666
+  },
+  "ZJetsToNuNu_120": {
+   "file_jet": 0.784,
+   "constituent_axis": 0.7833333333333333
+  },
+  "ZToQQ_124": {
+   "file_jet": 0.6833333333333333,
+   "constituent_axis": 0.684
+  }
+ },
+ "file_jet": {
+  "accuracy": 0.8595,
+  "stat_error": 0.002006321260416686
+ },
+ "constituent_axis": {
+  "accuracy": 0.8596666666666667,
+  "stat_error": 0.0020053253176553747
+ },
+ "prediction_agreement_note": "accuracies only; validated value from scripts/extract.py (file jet)"
+}

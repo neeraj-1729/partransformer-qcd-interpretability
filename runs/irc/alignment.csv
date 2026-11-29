@@ -1,0 +1,13 @@
+config,family,primary,n_aligned,unsafe_obs_unsafe_latent,unsafe_obs_other_latent,safe_obs_unsafe_latent,safe_obs_other_latent,odds_ratio,p,bh_rejected,claimed
+L1024_k8,collinear_keep,True,382,99,0,282,1,inf,1.0,False,False
+L1024_k8,collinear_scale,False,382,99,0,282,1,inf,1.0,,
+L1024_k8,soft_massless,True,382,78,0,304,0,nan,1.0,False,False
+L1024_k8,soft_pion,False,382,77,1,304,0,0.0,0.2041884816753927,,
+L4096_k16,collinear_keep,True,624,159,0,464,1,inf,1.0,False,False
+L4096_k16,collinear_scale,False,624,159,0,464,1,inf,1.0,,
+L4096_k16,soft_massless,True,624,126,0,498,0,nan,1.0,False,False
+L4096_k16,soft_pion,False,624,126,0,495,3,inf,1.0,,
+L4096_k32,collinear_keep,True,1210,342,0,867,1,inf,1.0,False,False
+L4096_k32,collinear_scale,False,1210,342,0,867,1,inf,1.0,,
+L4096_k32,soft_massless,True,1210,286,0,924,0,nan,1.0,False,False
+L4096_k32,soft_pion,False,1210,284,2,922,2,0.3080260303687636,0.23872989797188998,,

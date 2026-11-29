@@ -1,0 +1,553 @@
+{
+ "L1024_k8": {
+  "replicated_3_of_3": [
+   "mass"
+  ],
+  "replicated_2_of_3": [
+   "sdmass",
+   "tau3",
+   "width"
+  ],
+  "claimed_in_one_seed": [
+   "tau2",
+   "tau21"
+  ],
+  "never_claimed": [
+   "n_constituents",
+   "ptd",
+   "tau1",
+   "tau4"
+  ],
+  "per_seed": {
+   "0": {
+    "pipeline_ok": true,
+    "calibrated": true,
+    "claimed": [
+     "mass",
+     "sdmass",
+     "tau2",
+     "tau21",
+     "tau3",
+     "width"
+    ],
+    "poorly_matched": [
+     "n_constituents",
+     "tau4"
+    ]
+   },
+   "1": {
+    "pipeline_ok": true,
+    "calibrated": true,
+    "claimed": [
+     "mass",
+     "sdmass",
+     "tau3"
+    ],
+    "poorly_matched": [
+     "n_constituents",
+     "tau4"
+    ]
+   },
+   "2": {
+    "pipeline_ok": true,
+    "calibrated": true,
+    "claimed": [
+     "mass",
+     "width"
+    ],
+    "poorly_matched": [
+     "n_constituents",
+     "ptd",
+     "tau3"
+    ]
+   }
+  },
+  "cross_seed": {
+   "mass": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [
+     0,
+     1,
+     2
+    ],
+    "n_claimed": 3,
+    "replicated": true
+   },
+   "n_constituents": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [],
+    "n_claimed": 0,
+    "replicated": false
+   },
+   "ptd": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [],
+    "n_claimed": 0,
+    "replicated": false
+   },
+   "sdmass": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [
+     0,
+     1
+    ],
+    "n_claimed": 2,
+    "replicated": true
+   },
+   "tau1": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [],
+    "n_claimed": 0,
+    "replicated": false
+   },
+   "tau2": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [
+     0
+    ],
+    "n_claimed": 1,
+    "replicated": false
+   },
+   "tau21": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [
+     0
+    ],
+    "n_claimed": 1,
+    "replicated": false
+   },
+   "tau3": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [
+     0,
+     1
+    ],
+    "n_claimed": 2,
+    "replicated": true
+   },
+   "tau4": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [],
+    "n_claimed": 0,
+    "replicated": false
+   },
+   "width": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [
+     0,
+     2
+    ],
+    "n_claimed": 2,
+    "replicated": true
+   }
+  }
+ },
+ "L4096_k16": {
+  "replicated_3_of_3": [
+   "mass"
+  ],
+  "replicated_2_of_3": [
+   "tau2"
+  ],
+  "claimed_in_one_seed": [
+   "ptd",
+   "tau3"
+  ],
+  "never_claimed": [
+   "is_muon",
+   "n_constituents",
+   "sdmass",
+   "tau1",
+   "tau21",
+   "tau4",
+   "width"
+  ],
+  "per_seed": {
+   "0": {
+    "pipeline_ok": true,
+    "calibrated": true,
+    "claimed": [
+     "mass",
+     "ptd",
+     "tau2"
+    ],
+    "poorly_matched": [
+     "tau1"
+    ]
+   },
+   "1": {
+    "pipeline_ok": true,
+    "calibrated": true,
+    "claimed": [
+     "mass",
+     "tau3"
+    ],
+    "poorly_matched": [
+     "n_constituents",
+     "ptd",
+     "width"
+    ]
+   },
+   "2": {
+    "pipeline_ok": true,
+    "calibrated": true,
+    "claimed": [
+     "mass",
+     "tau2"
+    ],
+    "poorly_matched": [
+     "n_constituents",
+     "ptd",
+     "tau4"
+    ]
+   }
+  },
+  "cross_seed": {
+   "is_muon": {
+    "tested": [
+     0,
+     2
+    ],
+    "claimed": [],
+    "n_claimed": 0,
+    "replicated": false
+   },
+   "mass": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [
+     0,
+     1,
+     2
+    ],
+    "n_claimed": 3,
+    "replicated": true
+   },
+   "n_constituents": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [],
+    "n_claimed": 0,
+    "replicated": false
+   },
+   "ptd": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [
+     0
+    ],
+    "n_claimed": 1,
+    "replicated": false
+   },
+   "sdmass": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [],
+    "n_claimed": 0,
+    "replicated": false
+   },
+   "tau1": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [],
+    "n_claimed": 0,
+    "replicated": false
+   },
+   "tau2": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [
+     0,
+     2
+    ],
+    "n_claimed": 2,
+    "replicated": true
+   },
+   "tau21": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [],
+    "n_claimed": 0,
+    "replicated": false
+   },
+   "tau3": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [
+     1
+    ],
+    "n_claimed": 1,
+    "replicated": false
+   },
+   "tau4": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [],
+    "n_claimed": 0,
+    "replicated": false
+   },
+   "width": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [],
+    "n_claimed": 0,
+    "replicated": false
+   }
+  }
+ },
+ "L4096_k32": {
+  "replicated_3_of_3": [
+   "mass",
+   "tau2"
+  ],
+  "replicated_2_of_3": [],
+  "claimed_in_one_seed": [
+   "ptd",
+   "tau3"
+  ],
+  "never_claimed": [
+   "is_muon",
+   "n_constituents",
+   "sdmass",
+   "tau1",
+   "tau21",
+   "tau4",
+   "width"
+  ],
+  "per_seed": {
+   "0": {
+    "pipeline_ok": true,
+    "calibrated": true,
+    "claimed": [
+     "mass",
+     "ptd",
+     "tau2"
+    ],
+    "poorly_matched": [
+     "n_constituents"
+    ]
+   },
+   "1": {
+    "pipeline_ok": true,
+    "calibrated": true,
+    "claimed": [
+     "mass",
+     "tau2"
+    ],
+    "poorly_matched": [
+     "n_constituents",
+     "ptd",
+     "tau1"
+    ]
+   },
+   "2": {
+    "pipeline_ok": true,
+    "calibrated": true,
+    "claimed": [
+     "mass",
+     "tau2",
+     "tau3"
+    ],
+    "poorly_matched": [
+     "n_constituents",
+     "ptd",
+     "tau4"
+    ]
+   }
+  },
+  "cross_seed": {
+   "is_muon": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [],
+    "n_claimed": 0,
+    "replicated": false
+   },
+   "mass": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [
+     0,
+     1,
+     2
+    ],
+    "n_claimed": 3,
+    "replicated": true
+   },
+   "n_constituents": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [],
+    "n_claimed": 0,
+    "replicated": false
+   },
+   "ptd": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [
+     0
+    ],
+    "n_claimed": 1,
+    "replicated": false
+   },
+   "sdmass": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [],
+    "n_claimed": 0,
+    "replicated": false
+   },
+   "tau1": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [],
+    "n_claimed": 0,
+    "replicated": false
+   },
+   "tau2": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [
+     0,
+     1,
+     2
+    ],
+    "n_claimed": 3,
+    "replicated": true
+   },
+   "tau21": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [],
+    "n_claimed": 0,
+    "replicated": false
+   },
+   "tau3": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [
+     2
+    ],
+    "n_claimed": 1,
+    "replicated": false
+   },
+   "tau4": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [],
+    "n_claimed": 0,
+    "replicated": false
+   },
+   "width": {
+    "tested": [
+     0,
+     1,
+     2
+    ],
+    "claimed": [],
+    "n_claimed": 0,
+    "replicated": false
+   }
+  }
+ }
+}

@@ -1,0 +1,10 @@
+quantity,observable,col_class,col_class_secondary,col_mass_sensitive,soft_class,soft_class_secondary,soft_mass_sensitive,col_observable_class,col_matches_observable,col_observable_mass_sensitive,soft_observable_class,soft_matches_observable,soft_observable_mass_sensitive
+logits,,unsafe-like,unsafe-like,False,unsafe-like,undetermined,True,,,,,,
+probe_mass,ref_mass,unsafe-like,unsafe-like,False,unsafe-like,unsafe-like,False,safe-like,False,False,safe-like,False,True
+probe_sdmass,ref_sdmass,unsafe-like,unsafe-like,False,unsafe-like,unsafe-like,False,safe-like,False,False,safe-like,False,True
+probe_width,ref_width,unsafe-like,unsafe-like,False,unsafe-like,unsafe-like,False,safe-like,False,False,safe-like,False,True
+probe_tau21,ref_tau21,unsafe-like,unsafe-like,False,unsafe-like,unsafe-like,False,safe-like,False,False,safe-like,False,True
+probe_tau32,ref_tau32,unsafe-like,unsafe-like,False,unsafe-like,undetermined,True,safe-like,False,False,safe-like,False,True
+probe_n_constituents,ref_n_constituents,unsafe-like,unsafe-like,False,unsafe-like,unsafe-like,False,unsafe-like,True,False,unsafe-like,True,False
+probe_ptd,ref_ptd,unsafe-like,unsafe-like,False,unsafe-like,unsafe-like,False,unsafe-like,True,False,safe-like,False,False
+probe_efp_mean,ref_efp_mean,unsafe-like,unsafe-like,False,unsafe-like,unsafe-like,False,safe-like,False,False,safe-like,False,False

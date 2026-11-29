@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper and this archive."
+title: "What does the Particle Transformer know about QCD? Analysis code, pre-registration and results"
+type: software
+authors:
+  - family-names: "Neeraj"
+    affiliation: "School of Physical Sciences, Indian Institute of Technology Mandi"
+    orcid: "https://orcid.org/0009-0003-7730-0343"
+  - family-names: "Sarkar"
+    given-names: "Amal"
+    affiliation: "School of Physical Sciences, Indian Institute of Technology Mandi"
+    orcid: "https://orcid.org/0000-0001-7540-7540"
+repository-code: "https://github.com/neeraj-1729/partransformer-qcd-interpretability"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-29"
+keywords:
+  - jet substructure
+  - Particle Transformer
+  - sparse autoencoders
+  - concept erasure
+  - mechanistic interpretability
+  - infrared and collinear safety
+  - quantum chromodynamics
+preferred-citation:
+  type: article
+  title: "What does the Particle Transformer know about QCD? Sparse autoencoders and concept erasure with null controls"
+  authors:
+    - family-names: "Neeraj"
+      orcid: "https://orcid.org/0009-0003-7730-0343"
+    - family-names: "Sarkar"
+      given-names: "Amal"
+      orcid: "https://orcid.org/0000-0001-7540-7540"
+  year: 2026
+  notes: "Submitted to Physical Review D; arXiv number to be added."

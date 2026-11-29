@@ -1,0 +1,15 @@
+[project]
+name = "jetsae"
+version = "0.1.0"
+description = "Analysis code for: What does the Particle Transformer know about QCD? Sparse autoencoders and concept erasure with null controls"
+requires-python = ">=3.10"
+dependencies = ["numpy<2", "scipy", "scikit-learn", "torch", "weaver-core==0.4.17", "uproot<5.2", "awkward", "vector", "energyflow", "opt_einsum", "pyyaml"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

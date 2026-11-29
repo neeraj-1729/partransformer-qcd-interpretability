@@ -1,0 +1,54 @@
+{
+ "L1024_k8_s1": {
+  "pipeline_ok": true,
+  "calibrated": true,
+  "rejected": [
+   "mass",
+   "sdmass",
+   "tau3"
+  ],
+  "poorly_matched": [
+   "n_constituents",
+   "tau4"
+  ],
+  "claimed": [
+   "mass",
+   "sdmass",
+   "tau3"
+  ]
+ },
+ "L4096_k16_s1": {
+  "pipeline_ok": true,
+  "calibrated": true,
+  "rejected": [
+   "mass",
+   "tau3"
+  ],
+  "poorly_matched": [
+   "n_constituents",
+   "ptd",
+   "width"
+  ],
+  "claimed": [
+   "mass",
+   "tau3"
+  ]
+ },
+ "L4096_k32_s1": {
+  "pipeline_ok": true,
+  "calibrated": true,
+  "rejected": [
+   "mass",
+   "tau2"
+  ],
+  "poorly_matched": [
+   "n_constituents",
+   "ptd",
+   "tau1"
+  ],
+  "claimed": [
+   "mass",
+   "tau2"
+  ]
+ }
+}

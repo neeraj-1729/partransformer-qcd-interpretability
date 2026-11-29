@@ -1,0 +1,10 @@
+config,seed,n_eligible,n_physics_groups,base_accuracy,positive_accuracy_after,positive_loss,rule1_pipeline_ok,p_jet_phi,p_jet_eta,control_size,rule2_calibrated,bh_rejected,poorly_matched,claimed
+L1024_k8,0,956,10,0.7461400032043457,0.18713998794555664,0.5590000152587891,True,0.449,0.808,24,True,mass;sdmass;tau2;tau21;tau3;width,n_constituents;tau4,mass;sdmass;tau2;tau21;tau3;width
+L1024_k8,1,961,10,0.7461400032043457,0.19393999874591827,0.5522000044584274,True,0.963,0.934,23,True,mass;sdmass;tau3,n_constituents;tau4,mass;sdmass;tau3
+L1024_k8,2,964,10,0.7461400032043457,0.19273999333381653,0.5534000098705292,True,0.709,0.983,19,True,mass;ptd;width,n_constituents;ptd;tau3,mass;width
+L4096_k16,0,3333,11,0.7461400032043457,0.19711999595165253,0.5490200072526932,True,0.257,0.934,39,True,mass;ptd;tau1;tau2,tau1,mass;ptd;tau2
+L4096_k16,1,3348,10,0.7461400032043457,0.19563999772071838,0.5505000054836273,True,0.779,0.386,37,True,mass;tau3,n_constituents;ptd;width,mass;tau3
+L4096_k16,2,3305,11,0.7461400032043457,0.1608399897813797,0.585300013422966,True,0.411,0.39,36,True,mass;tau2,n_constituents;ptd;tau4,mass;tau2
+L4096_k32,0,3608,11,0.7461400032043457,0.17688000202178955,0.5692600011825562,True,0.404,0.98,68,True,mass;ptd;tau2,n_constituents,mass;ptd;tau2
+L4096_k32,1,3501,11,0.7461400032043457,0.11907999962568283,0.6270600035786629,True,0.668,0.806,51,True,mass;tau2,n_constituents;ptd;tau1,mass;tau2
+L4096_k32,2,3615,11,0.7461400032043457,0.15875999629497528,0.5873800069093704,True,0.818,0.998,69,True,mass;ptd;tau2;tau3,n_constituents;ptd;tau4,mass;tau2;tau3
