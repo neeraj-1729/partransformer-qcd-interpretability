@@ -1,5 +1,7 @@
 # What does the Particle Transformer know about QCD?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24671641.svg)](https://doi.org/10.5281/zenodo.24671641)
+
 Analysis code, pre-registration and result tables for
 
 > Neeraj and A. Sarkar, *What does the Particle Transformer know about QCD?
@@ -92,5 +94,6 @@ checkpoints and per-jet outputs are not included (tens to hundreds of GB).
 
 ## Licence and citation
 
-Code: MIT licence (`LICENSE`). Please cite the paper and this archive
-(`CITATION.cff`).
+Code: MIT licence (`LICENSE`). Please cite the paper and this archive,
+doi:[10.5281/zenodo.24671641](https://doi.org/10.5281/zenodo.24671641) (all
+versions; see `CITATION.cff`).

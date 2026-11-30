@@ -12,6 +12,14 @@ authors:
     orcid: "https://orcid.org/0000-0001-7540-7540"
 repository-code: "https://github.com/neeraj-1729/partransformer-qcd-interpretability"
 license: MIT
+doi: "10.5281/zenodo.24671641"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24671641"
+    description: "Zenodo concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.24671642"
+    description: "Zenodo DOI of version v1.0.0"
 version: "1.0.0"
 date-released: "2026-11-29"
 keywords:
