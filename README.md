@@ -4,7 +4,7 @@ Analysis code, pre-registration and result tables for
 
 > Neeraj and A. Sarkar, *What does the Particle Transformer know about QCD?
 > Sparse autoencoders and concept erasure with null controls*,
-> arXiv number to be added.
+> [arXiv:2611.35801](https://arxiv.org/abs/2611.35801) [hep-ph] (2026).
 
 The study asks which QCD information the public kinematic Particle Transformer
 checkpoint (`ParT_kin`) encodes and uses on JetClass, with sparse autoencoders

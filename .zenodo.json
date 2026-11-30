@@ -1,7 +1,7 @@
 {
   "title": "What does the Particle Transformer know about QCD? Analysis code, pre-registration and results",
   "upload_type": "software",
-  "description": "<p>Analysis code, pre-registered study designs (PLAN.md), dated decision log (DECISIONS.md) and result tables for the paper <i>What does the Particle Transformer know about QCD? Sparse autoencoders and concept erasure with null controls</i> (Neeraj and A. Sarkar). The code tests which QCD information the public kinematic Particle Transformer encodes and uses on JetClass, with sparse autoencoders, linear concept erasure (LEACE), SAE group ablation and direct infrared and collinear perturbations, each against null controls.</p>",
+  "description": "<p>Analysis code, pre-registered study designs (PLAN.md), dated decision log (DECISIONS.md) and result tables for the paper <i>What does the Particle Transformer know about QCD? Sparse autoencoders and concept erasure with null controls</i> (Neeraj and A. Sarkar, arXiv:2611.35801). The code tests which QCD information the public kinematic Particle Transformer encodes and uses on JetClass, with sparse autoencoders, linear concept erasure (LEACE), SAE group ablation and direct infrared and collinear perturbations, each against null controls.</p>",
   "creators": [
     {
       "name": "Neeraj",
@@ -27,6 +27,12 @@
     "JetClass"
   ],
   "related_identifiers": [
+    {
+      "identifier": "arXiv:2611.35801",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "arxiv"
+    },
     {
       "identifier": "10.5281/zenodo.6619768",
       "relation": "references",
