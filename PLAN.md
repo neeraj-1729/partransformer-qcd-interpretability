@@ -576,7 +576,8 @@ physics plus simulation-specific features.
   runs/wp4/SUMMARY.md).** While small-b200 looked blocked, the same code also ran on the
   login-node CPU, on a reduced sample (50k fit / 5k eval jets) for P1b, P1c and P3b-d
   (runs/wp4/, runs/wp4/reduced/). All pre-set readings have the same outcome in both; the
-  numbers below are the full specification. P4 (fine-tuning without masses) was not run for this version.
+  numbers below are the full specification. P4 (fine-tuning without masses) ran last, as job 11154
+  (below); it is not in Zenodo v1.1.0 and is in v1.2.0 and the submitted paper.
   **P1a:** EFN eval accuracy 0.3563, PFN 0.5386 (20-epoch cap); readout R^2 EFN/PFN: mass
   0.780/0.817, width 0.999/0.994, n_const 0.223/0.999, EFP median 0.824/0.823. Rule 1
   passes for both. **EFN: logits, all 8 readouts and all 101 EFP readouts safe-like** in
@@ -622,6 +623,20 @@ physics plus simulation-specific features.
   4.8e-4; the matched null moves ln m^2 by 0.001 and e_log by 4.7e-4. Muons (11,613): the
   ln E - ln pT shift between muon and pion mass has median 6e-7, 99% 2.1e-3; above 1e-5 for 25%
   and above the float32 spacing of the standardised input for 59%.
+  **P4 (job 11154, commit c479066, 20 min, 0.34 GPU-h):** one epoch of fine-tuning on 1M new
+  jets (25,000-44,999), AdamW lr 1e-4 cosine, batch 512. Accuracy on 50k eval jets
+  (unmodified / massless inputs): pretrained 0.7461 / 0.6402; fine-tuned massless 0.6545 /
+  0.6844; fine-tuned unmodified 0.7326 / 0.6447. Information content of the masses, acc(ii,
+  unmodified) - acc(i, massless) = +0.0482 [+0.0453, +0.0513]: fine-tuning without masses
+  recovers 0.044 of the 0.106 massless drop. The unmodified control loses 0.0135 [0.0113,
+  0.0156] against the pretrained checkpoint.
+  Reading: of the 0.106 drop of the pretrained model, 0.044 (about 40%) is adaptation, the
+  cost of evaluating a model trained with masses on inputs without them, which one epoch of
+  massless fine-tuning recovers. The rest is not recovered: 0.062 below the pretrained
+  checkpoint, or 0.048 [0.045, 0.051] against the like-for-like control (same steps, with
+  masses). The 0.048 is the information content of the masses for a tagger allowed to adapt.
+  Masses remain a real source of information, at about half the size of the fixed-model
+  drop; the 0.106 measures ParT_kin's dependence on them, as the paper states.
 - End-to-end smoke run on 10k jets works (CPU). Numbers from it are not
   physics: too few jets, five classes, 48% dead latents.
 

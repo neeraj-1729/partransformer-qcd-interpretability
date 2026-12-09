@@ -8,7 +8,7 @@ The job started unexpectedly while the login-node CPU runs were going. The CPU r
 - full sample on the CPU: P1a, P2, P1d–f, P3a (`runs/wp4/`);
 - reduced sample (amendment: 50k fit / 5k eval jets): P1b, P1c, P3b–d (`runs/wp4/reduced/`).
 
-Every pre-set reading gives the same outcome in both. Where the two differ, the full-specification numbers stand. P4: see its section.
+Every pre-set reading gives the same outcome in both. Where the two differ, the full-specification numbers stand. P4 ran afterwards as GPU job 11154 (see its section).
 
 ## Full specification (GPU job 11125, `runs/wp4_gpu/`)
 
@@ -172,6 +172,32 @@ Further columns for matched_momentum_null: pt_log 5.30e-4, logptrel 5.74e-4, del
 - Shift of ln E − ln pT from the muon to the pion mass: median 6.0e-7, 90% 1.2e-4, 99% 2.1e-3, max 6.9e-3.
 - Fraction of muons with a shift > 1e-5: 0.251.
 - Fraction above the float32 spacing of the standardised input: 0.591.
+
+### P4. Fine-tuning without masses (GPU job 11154, `runs/wp4_gpu/finetune.json`)
+
+Commit c479066 (clean), 16:49–17:09 IST, 20 min 19 s = 0.34 GPU-h. Smoke test on the login-node CPU. Two runs from the public ParT_kin checkpoint, each one epoch on jets 25,000–44,999 of every file (1M jets, 1,954 steps, AdamW lr 1e-4 with cosine decay, batch 512):
+- massless inputs: final training loss 0.896;
+- unmodified inputs: final training loss 0.766.
+
+Evaluation on 50k eval jets, accuracy [95% CI] and macro AUC:
+
+| model | on unmodified inputs | on massless inputs |
+|---|---|---|
+| pretrained | 0.7461 [0.7424, 0.7499], AUC 0.9657 | 0.6402 [0.6361, 0.6444], AUC 0.9427 |
+| fine-tuned massless (i) | 0.6545 [0.6504, 0.6587], AUC 0.9439 | **0.6844** [0.6802, 0.6887], AUC 0.9487 |
+| fine-tuned unmodified (ii) | **0.7326** [0.7287, 0.7364], AUC 0.9621 | 0.6447 [0.6405, 0.6486], AUC 0.9413 |
+
+**Information content of the masses**, acc(ii on unmodified) − acc(i on massless): **+0.0482 [+0.0453, +0.0513]**, p 0.002 (the bootstrap minimum).
+
+Paired differences, all with p 0.002:
+
+| difference | value [95% CI] |
+|---|---|
+| pretrained: unmodified − massless | +0.1059 [+0.1022, +0.1101] |
+| (i) on massless − pretrained on massless | +0.0442 [+0.0408, +0.0480] |
+| (ii) on unmodified − pretrained on unmodified | −0.0135 [−0.0156, −0.0113] |
+| (i): on unmodified − on massless | −0.0299 [−0.0330, −0.0269] |
+| (ii): on massless − on unmodified | −0.0879 [−0.0916, −0.0845] |
 
 # Login-node CPU runs (before the GPU job was seen to have run)
 

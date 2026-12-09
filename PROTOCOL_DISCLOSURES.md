@@ -52,11 +52,13 @@ Every design choice, calibration acceptance rule and amendment was recorded in t
      - the exact-split diagnostics and per-jet distributions;
      - the additivity positive control;
      - concept correlations, conditional erasure and binned erasure of the known observables;
-     - the muon-to-pion-mass and matched-momentum variants.
-   - **Run.** All reported numbers come from one run of the full design: 200k fit and 50k evaluation jets, GPU job 11125, 0.30 GPU-h. Outputs are in `runs/wp4_gpu/`, with the summary in `runs/wp4/SUMMARY.md`.
+     - the muon-to-pion-mass and matched-momentum variants;
+     - fine-tuning on massless inputs, with a fine-tuned control on unmodified inputs (P4).
+   - **Run.** All reported numbers except P4 come from one run of the full design: 200k fit and 50k evaluation jets, GPU job 11125, 0.30 GPU-h. Outputs are in `runs/wp4_gpu/`, with the summary in `runs/wp4/SUMMARY.md`.
    - **CPU replication.** Because the GPU queue was blocked, a replication on a login-node CPU was logged in advance (outputs in `runs/wp4/` and `runs/wp4/reduced/`).
      - Its ParT_kin-dependent parts ran on 50k fit and 5k evaluation jets.
      - Every pre-set reading agrees between the two runs.
      - The only difference: the conditional increment of τ32 given (m_J, n_const), significant in the full run, is not significant on the reduced sample (p = 0.126).
-   - **Not run.** A planned fine-tuning of ParT_kin on massless inputs (P4) was not run for this version.
+   - **P4 run.** P4 ran last, as GPU job 11154 (0.34 GPU-h), with its design logged before the run and not changed. It used 10⁶ training jets not used elsewhere and the same 50k evaluation jets. Output: `runs/wp4_gpu/finetune.json`; numbers in `runs/wp4/SUMMARY.md`.
+   - *Disclosure:* one epoch of fine-tuning on unmodified inputs costs 0.013 against the pretrained checkpoint, so the control is not neutral. The information content of the masses is therefore taken between the two fine-tuned models, which used identical steps, as designed.
    - *Disclosure 7:* these controls were designed after all earlier results were known, in order to test them.

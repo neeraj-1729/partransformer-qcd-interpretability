@@ -86,6 +86,7 @@ erasure, IRC response and generator masses of the revised paper):
 | P1d-f: readout errors and signed shifts, exact-split handling, per-jet distributions | `wp4_irc_cpu.py` | `runs/wp4_gpu/readout_error.csv`, `split_handling.json`, `irc_hist.npz` |
 | P3a-c: concept correlations, conditional erasure, binned known_all | `wp4_erasure.py` | `runs/wp4_gpu/erasure/` |
 | P3d: mass-removal nulls (muons at the pion mass, matched-momentum null) | `wp4_mass.py`, `src/jetsae/masses_wp4.py` | `runs/wp4_gpu/mass/` |
+| P4: fine-tuning without masses, with a fine-tuned control (added in v1.2.0; job `slurm/iitmandi/wp4_finetune.sbatch`) | `wp4_finetune.py` | `runs/wp4_gpu/finetune.json` |
 | Summary | `wp4_summary.py` | `runs/wp4/SUMMARY.md` |
 
 The full specification ran as one GPU job (`slurm/iitmandi/wp4.sbatch`); its
