@@ -1,0 +1,11 @@
+modes,quantity,collinear,collinear_expected,soft,soft_expected,ok
+primary,ref_efp_median,safe-like,safe-like,safe-like,safe-like,True
+primary,ref_mass,safe-like,safe-like,safe-like,safe-like,True
+primary,ref_sdmass,safe-like,safe-like,safe-like,safe-like,True
+primary,ref_n_constituents,unsafe-like,unsafe-like,unsafe-like,unsafe-like,True
+primary,ref_ptd,unsafe-like,unsafe-like,safe-like,safe-like,True
+secondary,ref_efp_median,safe-like,safe-like,safe-like,safe-like,True
+secondary,ref_mass,safe-like,safe-like,unsafe-like,safe-like,False
+secondary,ref_sdmass,safe-like,safe-like,undetermined,safe-like,False
+secondary,ref_n_constituents,unsafe-like,unsafe-like,unsafe-like,unsafe-like,True
+secondary,ref_ptd,unsafe-like,unsafe-like,safe-like,safe-like,True

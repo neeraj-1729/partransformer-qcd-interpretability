@@ -1,0 +1,3 @@
+network,n_components,n_classified,additive,copying,neither,unclassified,A_max_classified,A_median_classified,C_median_classified,S_max_classified,n_jets
+efn,128,108,108,0,0,20,0.0,0.0,0.5,0.0,49999
+pfn,128,94,1,0,93,34,5.521938056512841,0.5000396294793489,0.5709312307554699,0.0,49999

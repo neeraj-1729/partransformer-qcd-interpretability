@@ -570,6 +570,58 @@ physics plus simulation-specific features.
   erasure/ cls_blocks.1.json, decision.json; irc/ rules.json, response_meta.json,
   quantities.csv, rule1.csv, rule2.csv, flips.csv; mass_removal/ results.json,
   per_class.csv).
+- **WP4 supervisor-requested controls (WP4_CONTROLS.md; full specification
+  run as GPU job 11125, commit bef3832, 17 min 48 s, 0.30 GPU-h; designs, amendment and run
+  records in DECISIONS.md 2026-12-09; tables in runs/wp4_gpu/, numbers in
+  runs/wp4/SUMMARY.md).** While small-b200 looked blocked, the same code also ran on the
+  login-node CPU, on a reduced sample (50k fit / 5k eval jets) for P1b, P1c and P3b-d
+  (runs/wp4/, runs/wp4/reduced/). All pre-set readings have the same outcome in both; the
+  numbers below are the full specification. P4 (fine-tuning without masses) was not run for this version.
+  **P1a:** EFN eval accuracy 0.3563, PFN 0.5386 (20-epoch cap); readout R^2 EFN/PFN: mass
+  0.780/0.817, width 0.999/0.994, n_const 0.223/0.999, EFP median 0.824/0.823. Rule 1
+  passes for both. **EFN: logits, all 8 readouts and all 101 EFP readouts safe-like** in
+  collinear keep/scale and soft massless/pion (mass readout R 1.3e-6 collinear, 9.9e-5 soft,
+  slope 1.00; floor 6.6e-4; flips 0.0000 / 0.0002). **PFN: all unsafe-like** (mass 0.056 /
+  0.068, slope -0.00; logits 0.172 / 0.057; flips 13.7% / 4.7%). Pre-set readings held: the
+  method detects safety (EFN) and unsafety (PFN). **P2:** EFN 108 of 108 classified terms
+  additive (A = 0); PFN 1 of 94 additive (A 0.093), 93 neither (A median 0.50). Pre-set reading
+  held. **P1b (ParT_kin cls_blocks.1, accuracy 0.7461):** erasing n_const (rank 19) or n_const
+  + ptd (rank 38) lowers readout R^2 (mass 0.921 -> 0.560 / 0.447, EFP median 0.873 -> 0.532
+  / 0.462; n_const -> 0.000); every refitted readout and all 101 EFP readouts stay
+  unsafe-like, with larger R (mass, keep split: 0.066 -> 0.132 / 0.179; soft f = 1e-5:
+  0.255 -> 0.441 / 0.382). Pre-set reading: the mass/EFP response is not carried by the
+  linear multiplicity direction. **P1c:** covariance-null median R 0.125 (keep split), 0.161
+  (soft f = 1e-5); original mass, sdmass, width, tau21, n_const and EFP-mean readouts sit at
+  percentiles 0-35 in all three collinear sets (at or below the null median: they move like
+  a generic direction there); ptd 98-100, tau32 44-93; under soft f = 1e-5 mass 95, tau32 98,
+  n_const 4. Refitted mass readout after erasing n_const+ptd: percentiles 90-100.
+  **P1d:** mass readout residual sd 0.281 of sd(y); R / residual sd 0.235 (keep split), 0.905
+  (soft f = 1e-5); signed shifts mass +0.004 / +0.242, ptd -0.273 / -0.096. **P1e:** weaver
+  clamps Delta, kT, z and m^2 at eps = 1e-8; exact-split daughters sit at lnDelta = lnkT =
+  -18.42 in 100% of jets (lnm2 at the clamp in 29%); none of the 43.6M real pairs of the
+  unperturbed jets is at the clamp; smallest Delta R per jet: median 3.5e-3, min 7.2e-6, below
+  1e-4 in 0.12% and below 1e-3 in 6.7% of jets. **P1f:** histograms in runs/wp4/irc_hist.npz.
+  **P3a (200k fit jets):** Spearman mass-sdmass 0.83, mass-width 0.80, n_const-ptd -0.79,
+  tau2-n_const 0.76, mass-tau21 -0.05, mass-tau32 -0.23, EFP PC1-mass 0.86; ridge R^2 of each
+  scalar from the 101 log EFPs: tau21 0.945, width 0.906, tau2 0.896, n_const 0.747, mass
+  0.732, sdmass 0.707, tau32 0.667, ptd 0.648 (20-bin argmax accuracy 0.14-0.23, chance 0.05).
+  **P3b:** increments over erasing {mass, n_const}: tau21 +0.091 (null 0.048, p 0.001,
+  claimed), tau32 +0.076 (null 0.048, p 0.001, claimed), efp +0.081 (null 0.025, p 0.001,
+  claimed); n_const given mass +0.112 (p 0.001, claimed); mass given n_const +0.236 (p 0.001,
+  BH-rejected but incomplete: mass-bin probe 0.088 > limit 0.072, not claimed). Residualised
+  tau21 alone: loss 0.161, null 0.053, p 0.001, complete. (Reduced CPU run: tau32 p 0.126.)
+  **P3c:** known_all_binned erases rank 111 of 128 (near-total; informative only relative to
+  its null): accuracy 0.135, loss 0.611 vs null 0.534 [q95 0.560], p 0.001, probes complete.
+  known_all_massbinned: rank 53, accuracy 0.268 (continuous known_all: 0.413), loss 0.478 vs
+  null 0.196, p 0.001; EFP and continuous scalars complete, mass/sdmass bin probes 0.079 /
+  0.081 incomplete. **P3d (base 0.7461):** massless -0.1059 [-0.1101, -0.1022], permuted
+  -0.1150, muons massless -0.0163, pion mass -0.0221, muons at the pion mass -0.0370 [-0.0389,
+  -0.0350] (Hqql -0.143, Tbl -0.118, Hbb -0.097), matched-momentum null -0.0013 [-0.0019,
+  -0.0007] (flips 0.7%; 3 classes at -0.003). Pre-set reading held: the matched-momentum
+  null costs much less than massless. Input shifts: massless moves ln m^2 by 0.186 and e_log by
+  4.8e-4; the matched null moves ln m^2 by 0.001 and e_log by 4.7e-4. Muons (11,613): the
+  ln E - ln pT shift between muon and pion mass has median 6e-7, 99% 2.1e-3; above 1e-5 for 25%
+  and above the float32 spacing of the standardised input for 59%.
 - End-to-end smoke run on 10k jets works (CPU). Numbers from it are not
   physics: too few jets, five classes, 48% dead latents.
 

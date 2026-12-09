@@ -1,0 +1,379 @@
+[B] start 2026-12-09T13:14:56+05:30
+HToBB_120.root: 1000 jets (5 s)
+HToBB_121.root: 1000 jets (7 s)
+HToBB_122.root: 1000 jets (10 s)
+HToBB_123.root: 1000 jets (13 s)
+HToBB_124.root: 1000 jets (16 s)
+HToCC_120.root: 1000 jets (18 s)
+HToCC_121.root: 1000 jets (21 s)
+HToCC_122.root: 1000 jets (24 s)
+HToCC_123.root: 1000 jets (27 s)
+HToCC_124.root: 1000 jets (29 s)
+HToGG_120.root: 1000 jets (32 s)
+HToGG_121.root: 1000 jets (35 s)
+HToGG_122.root: 1000 jets (38 s)
+HToGG_123.root: 1000 jets (41 s)
+HToGG_124.root: 1000 jets (43 s)
+HToWW2Q1L_120.root: 1000 jets (46 s)
+HToWW2Q1L_121.root: 1000 jets (49 s)
+HToWW2Q1L_122.root: 1000 jets (52 s)
+HToWW2Q1L_123.root: 1000 jets (54 s)
+HToWW2Q1L_124.root: 1000 jets (57 s)
+HToWW4Q_120.root: 1000 jets (60 s)
+HToWW4Q_121.root: 1000 jets (63 s)
+HToWW4Q_122.root: 1000 jets (66 s)
+HToWW4Q_123.root: 1000 jets (71 s)
+HToWW4Q_124.root: 1000 jets (76 s)
+TTBarLep_120.root: 1000 jets (80 s)
+TTBarLep_121.root: 1000 jets (84 s)
+TTBarLep_122.root: 1000 jets (88 s)
+TTBarLep_123.root: 1000 jets (93 s)
+TTBarLep_124.root: 1000 jets (98 s)
+TTBar_120.root: 1000 jets (102 s)
+TTBar_121.root: 1000 jets (107 s)
+TTBar_122.root: 1000 jets (111 s)
+TTBar_123.root: 1000 jets (116 s)
+TTBar_124.root: 1000 jets (120 s)
+WToQQ_120.root: 1000 jets (125 s)
+WToQQ_121.root: 1000 jets (130 s)
+WToQQ_122.root: 1000 jets (135 s)
+WToQQ_123.root: 1000 jets (139 s)
+WToQQ_124.root: 1000 jets (144 s)
+ZJetsToNuNu_120.root: 1000 jets (148 s)
+ZJetsToNuNu_121.root: 1000 jets (153 s)
+ZJetsToNuNu_122.root: 1000 jets (158 s)
+ZJetsToNuNu_123.root: 1000 jets (161 s)
+ZJetsToNuNu_124.root: 1000 jets (164 s)
+ZToQQ_120.root: 1000 jets (166 s)
+ZToQQ_121.root: 1000 jets (170 s)
+ZToQQ_122.root: 1000 jets (175 s)
+ZToQQ_123.root: 1000 jets (179 s)
+ZToQQ_124.root: 1000 jets (183 s)
+none                   acc 0.7461
+massless               acc 0.6402 | d acc -0.1059 [-0.1101215, -0.10221949999999998] flips 0.2731 | BH claims 9
+muons_massless         acc 0.7298 | d acc -0.0163 [-0.017759999999999998, -0.014938999999999956] flips 0.0356 | BH claims 9
+pion_mass              acc 0.7240 | d acc -0.0221 [-0.024461000000000035, -0.019539] flips 0.1023 | BH claims 10
+permuted_mass          acc 0.6310 | d acc -0.1150 [-0.11885999999999997, -0.11143899999999998] flips 0.2506 | BH claims 10
+muons_pion_mass        acc 0.7091 | d acc -0.0370 [-0.03894100000000008, -0.03501949999999994] flips 0.0586 | BH claims 9
+matched_momentum_null  acc 0.7447 | d acc -0.0013 [-0.0019200000000000328, -0.0007200000000000511] flips 0.0069 | BH claims 3
+muon precision: {"n_muons": 11613, "p_quantiles": {"0": 0.7638231698840728, "0.01": 1.4058752752370869, "0.1": 6.003937455695551, "0.5": 83.00027388506462, "0.9": 447.1743964803364, "0.99": 905.3108464162727, "1": 1959.0692450366091}, "shift_ln_e_minus_ln_pt_quantiles": {"0": 1.0834018127070522e-09, "0.01": 5.073378908093673e-09, "0.1": 2.0793874888624942e-08, "0.5": 6.035723041364349e-07, "0.9": 0.00011530084798976338, "0.99": 0.0020876217649772938, "1": 0.006944684743799501}, "fraction_shift_above_1e-5": 0.25118401791096184, "fraction_standardised_shift_above_float32_spacing": 0.5913200723327305, "standardised_float32_spacing_median": 1.1920928955078125e-07}
+shift {'set': 'massless', 'part_pt_log': 0.0, 'part_e_log': 0.00047897892896632674, 'part_logptrel': 0.0, 'part_logerel': 0.0005240426633842929, 'part_deltaR': 0.0, 'part_deta': 0.0, 'part_dphi': 0.0, 'ln_kT': 0.00493737180980994, 'ln_z': 0.0, 'ln_delta': 0.004937371811310454, 'ln_m2': 0.18632759475944163, 'n_particles': 1969432, 'n_pairs': 87201792}
+shift {'set': 'muons_massless', 'part_pt_log': 0.0, 'part_e_log': 5.045173725362052e-07, 'part_logptrel': 0.0, 'part_logerel': 5.805696392338277e-07, 'part_deltaR': 0.0, 'part_deta': 0.0, 'part_dphi': 0.0, 'ln_kT': 4.687461695306557e-06, 'ln_z': 0.0, 'ln_delta': 4.6874643229485934e-06, 'ln_m2': 0.000265489644199565, 'n_particles': 1969432, 'n_pairs': 87201792}
+shift {'set': 'pion_mass', 'part_pt_log': 0.0, 'part_e_log': 0.0003544311854570868, 'part_logptrel': 0.0, 'part_logerel': 0.0004243860930796687, 'part_deltaR': 0.0, 'part_deta': 0.0, 'part_dphi': 0.0, 'ln_kT': 0.0034901404752199854, 'ln_z': 0.0, 'ln_delta': 0.003490140471462461, 'ln_m2': 0.08185090518095765, 'n_particles': 1969432, 'n_pairs': 87201792}
+shift {'set': 'permuted_mass', 'part_pt_log': 0.0, 'part_e_log': 0.0015504233306176958, 'part_logptrel': 0.0, 'part_logerel': 0.0016030865876732095, 'part_deltaR': 0.0, 'part_deta': 0.0, 'part_dphi': 0.0, 'ln_kT': 0.013928370475368301, 'ln_z': 0.0, 'ln_delta': 0.013928370476377542, 'ln_m2': 0.2818949737656727, 'n_particles': 1969432, 'n_pairs': 87201792}
+shift {'set': 'muons_pion_mass', 'part_pt_log': 0.0, 'part_e_log': 3.741269903692883e-07, 'part_logptrel': 0.0, 'part_logerel': 4.3075704210293964e-07, 'part_deltaR': 0.0, 'part_deta': 0.0, 'part_dphi': 0.0, 'ln_kT': 3.4650785592662605e-06, 'ln_z': 0.0, 'ln_delta': 3.465077838839059e-06, 'ln_m2': 0.00014085993206832743, 'n_particles': 1969432, 'n_pairs': 87201792}
+shift {'set': 'matched_momentum_null', 'part_pt_log': 0.0005300755067526477, 'part_e_log': 0.00047421245220859, 'part_logptrel': 0.0005741166047236593, 'part_logerel': 0.0005190878193153129, 'part_deltaR': 9.209255664536501e-05, 'part_deta': 2.1813431840911154e-05, 'part_dphi': 1.9927620926233262e-05, 'ln_kT': 0.0012566198831968356, 'ln_z': 0.0010854350412411232, 'ln_delta': 0.00022826591126073583, 'ln_m2': 0.0009836307610343235, 'n_particles': 1969432, 'n_pairs': 87201792}
+done in 261 s
+[B] P3d done 2026-12-09T13:19:18+05:30
+HToBB_120.root jets 20000-23999: accuracy 0.6465
+HToBB_121.root jets 20000-23999: accuracy 0.6332
+HToBB_122.root jets 20000-23999: accuracy 0.6350
+HToBB_123.root jets 20000-23999: accuracy 0.6528
+HToBB_124.root jets 20000-23999: accuracy 0.6355
+HToCC_120.root jets 20000-23999: accuracy 0.5855
+HToCC_121.root jets 20000-23999: accuracy 0.5935
+HToCC_122.root jets 20000-23999: accuracy 0.5952
+HToCC_123.root jets 20000-23999: accuracy 0.5907
+HToCC_124.root jets 20000-23999: accuracy 0.5982
+HToGG_120.root jets 20000-23999: accuracy 0.7238
+HToGG_121.root jets 20000-23999: accuracy 0.7280
+HToGG_122.root jets 20000-23999: accuracy 0.7155
+HToGG_123.root jets 20000-23999: accuracy 0.7195
+HToGG_124.root jets 20000-23999: accuracy 0.7400
+HToWW2Q1L_120.root jets 20000-23999: accuracy 0.8652
+HToWW2Q1L_121.root jets 20000-23999: accuracy 0.8795
+HToWW2Q1L_122.root jets 20000-23999: accuracy 0.8742
+HToWW2Q1L_123.root jets 20000-23999: accuracy 0.8765
+HToWW2Q1L_124.root jets 20000-23999: accuracy 0.8810
+HToWW4Q_120.root jets 20000-23999: accuracy 0.7877
+HToWW4Q_121.root jets 20000-23999: accuracy 0.8000
+HToWW4Q_122.root jets 20000-23999: accuracy 0.7877
+HToWW4Q_123.root jets 20000-23999: accuracy 0.7945
+HToWW4Q_124.root jets 20000-23999: accuracy 0.7977
+TTBarLep_120.root jets 20000-23999: accuracy 0.9447
+TTBarLep_121.root jets 20000-23999: accuracy 0.9447
+TTBarLep_122.root jets 20000-23999: accuracy 0.9420
+TTBarLep_123.root jets 20000-23999: accuracy 0.9467
+TTBarLep_124.root jets 20000-23999: accuracy 0.9415
+TTBar_120.root jets 20000-23999: accuracy 0.9060
+TTBar_121.root jets 20000-23999: accuracy 0.8930
+TTBar_122.root jets 20000-23999: accuracy 0.8970
+TTBar_123.root jets 20000-23999: accuracy 0.9067
+TTBar_124.root jets 20000-23999: accuracy 0.8968
+WToQQ_120.root jets 20000-23999: accuracy 0.6897
+WToQQ_121.root jets 20000-23999: accuracy 0.7027
+WToQQ_122.root jets 20000-23999: accuracy 0.6953
+WToQQ_123.root jets 20000-23999: accuracy 0.7165
+WToQQ_124.root jets 20000-23999: accuracy 0.7003
+ZJetsToNuNu_120.root jets 20000-23999: accuracy 0.7332
+ZJetsToNuNu_121.root jets 20000-23999: accuracy 0.7318
+ZJetsToNuNu_122.root jets 20000-23999: accuracy 0.7210
+ZJetsToNuNu_123.root jets 20000-23999: accuracy 0.7260
+ZJetsToNuNu_124.root jets 20000-23999: accuracy 0.7285
+ZToQQ_120.root jets 20000-23999: accuracy 0.5753
+ZToQQ_121.root jets 20000-23999: accuracy 0.5683
+ZToQQ_122.root jets 20000-23999: accuracy 0.5697
+ZToQQ_123.root jets 20000-23999: accuracy 0.5713
+ZToQQ_124.root jets 20000-23999: accuracy 0.5683
+3a mass            EFP ridge R^2 0.7324  one-hot accuracy 0.1704
+3a sdmass          EFP ridge R^2 0.7069  one-hot accuracy 0.2187
+3a width           EFP ridge R^2 0.9061  one-hot accuracy 0.1975
+3a tau2            EFP ridge R^2 0.8958  one-hot accuracy 0.2053
+3a tau21           EFP ridge R^2 0.9450  one-hot accuracy 0.2344
+3a tau32           EFP ridge R^2 0.6672  one-hot accuracy 0.1392
+3a n_constituents  EFP ridge R^2 0.7467  one-hot accuracy 0.1720
+3a ptd             EFP ridge R^2 0.6476  one-hot accuracy 0.1600
+HToBB_120.root jets 24000-24999: accuracy 0.6350
+HToBB_121.root jets 24000-24999: accuracy 0.6480
+HToBB_122.root jets 24000-24999: accuracy 0.6110
+HToBB_123.root jets 24000-24999: accuracy 0.6290
+HToBB_124.root jets 24000-24999: accuracy 0.6140
+HToCC_120.root jets 24000-24999: accuracy 0.6130
+HToCC_121.root jets 24000-24999: accuracy 0.5950
+HToCC_122.root jets 24000-24999: accuracy 0.5920
+HToCC_123.root jets 24000-24999: accuracy 0.5730
+HToCC_124.root jets 24000-24999: accuracy 0.5900
+HToGG_120.root jets 24000-24999: accuracy 0.7140
+HToGG_121.root jets 24000-24999: accuracy 0.7060
+HToGG_122.root jets 24000-24999: accuracy 0.7250
+HToGG_123.root jets 24000-24999: accuracy 0.7280
+HToGG_124.root jets 24000-24999: accuracy 0.7320
+HToWW2Q1L_120.root jets 24000-24999: accuracy 0.8790
+HToWW2Q1L_121.root jets 24000-24999: accuracy 0.8740
+HToWW2Q1L_122.root jets 24000-24999: accuracy 0.8680
+HToWW2Q1L_123.root jets 24000-24999: accuracy 0.8660
+HToWW2Q1L_124.root jets 24000-24999: accuracy 0.8830
+HToWW4Q_120.root jets 24000-24999: accuracy 0.7850
+HToWW4Q_121.root jets 24000-24999: accuracy 0.7790
+HToWW4Q_122.root jets 24000-24999: accuracy 0.7810
+HToWW4Q_123.root jets 24000-24999: accuracy 0.7980
+HToWW4Q_124.root jets 24000-24999: accuracy 0.7600
+TTBarLep_120.root jets 24000-24999: accuracy 0.9520
+TTBarLep_121.root jets 24000-24999: accuracy 0.9500
+TTBarLep_122.root jets 24000-24999: accuracy 0.9490
+TTBarLep_123.root jets 24000-24999: accuracy 0.9520
+TTBarLep_124.root jets 24000-24999: accuracy 0.9490
+TTBar_120.root jets 24000-24999: accuracy 0.9220
+TTBar_121.root jets 24000-24999: accuracy 0.9070
+TTBar_122.root jets 24000-24999: accuracy 0.8990
+TTBar_123.root jets 24000-24999: accuracy 0.8920
+TTBar_124.root jets 24000-24999: accuracy 0.9010
+WToQQ_120.root jets 24000-24999: accuracy 0.7010
+WToQQ_121.root jets 24000-24999: accuracy 0.7200
+WToQQ_122.root jets 24000-24999: accuracy 0.7030
+WToQQ_123.root jets 24000-24999: accuracy 0.7010
+WToQQ_124.root jets 24000-24999: accuracy 0.7080
+ZJetsToNuNu_120.root jets 24000-24999: accuracy 0.7040
+ZJetsToNuNu_121.root jets 24000-24999: accuracy 0.7520
+ZJetsToNuNu_122.root jets 24000-24999: accuracy 0.7310
+ZJetsToNuNu_123.root jets 24000-24999: accuracy 0.7330
+ZJetsToNuNu_124.root jets 24000-24999: accuracy 0.7260
+ZToQQ_120.root jets 24000-24999: accuracy 0.5410
+ZToQQ_121.root jets 24000-24999: accuracy 0.5880
+ZToQQ_122.root jets 24000-24999: accuracy 0.6020
+ZToQQ_123.root jets 24000-24999: accuracy 0.5550
+ZToQQ_124.root jets 24000-24999: accuracy 0.5910
+fit 200000 / eval 50000 jets (539 s)
+base accuracy 0.7461, whitened rank 128
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+3b tau21 | mass+n_constituents: ranks 38 -> 57, loss 0.3797 -> 0.4702, increment +0.0905, null mean 0.04805755755755755, q95 0.06230399999999998, p 0.001, probe 0.239 / 0.156 / 0.057
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+3b tau32 | mass+n_constituents: ranks 38 -> 57, loss 0.3797 -> 0.4553, increment +0.0756, null mean 0.047930950950950936, q95 0.06237999999999999, p 0.001, probe 0.156 / 0.123 / 0.057
+3b efp | mass+n_constituents: ranks 38 -> 48, loss 0.3797 -> 0.4602, increment +0.0805, null mean 0.02468958958958958, q95 0.03487399999999999, p 0.001, probe 0.855 / 0.094 / -0.002
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+3b n_constituents | mass: ranks 19 -> 38, loss 0.2680 -> 0.3797, increment +0.1117, null mean 0.047938218218218205, q95 0.063288, p 0.001, probe 0.346 / 0.223 / 0.072
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+3b mass | n_constituents: ranks 19 -> 38, loss 0.1442 -> 0.3797, increment +0.2355, null mean 0.07334414414414418, q95 0.09054600000000006, p 0.001, probe 0.455 / 0.408 / 0.088
+3b tau21 residual: rank 19, loss 0.1605, null mean 0.0532, p 0.001, probe 0.178 -> 0.065 (chance 0.052)
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+3c known_all_binned: rank 111 (z columns 241), accuracy 0.1349, loss +0.6112, null mean 0.5337 q95 0.5598, p 0.001; probes after: efp -0.001, mass 0.056, sdmass 0.058, tau21 0.049, tau32 0.053, n_constituents 0.061, ptd 0.057, width 0.053
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+3c known_all_massbinned: rank 53 (z columns 146), accuracy 0.2679, loss +0.4783, null mean 0.1956 q95 0.2261, p 0.001; probes after: efp -0.002, mass 0.079, sdmass 0.081, tau21 -0.003, tau32 -0.003, n_constituents -0.002, ptd -0.003, width -0.002
+done in 802 s
+[B] end 2026-12-09T13:32:42+05:30

@@ -1,0 +1,44 @@
+{
+ "weaver_version": "0.4.17",
+ "pairwise_lv_fts_source": "def pairwise_lv_fts(xi, xj, num_outputs=4, eps=1e-8, for_onnx=False):\n    pti, rapi, phii = to_ptrapphim(xi, False, eps=None, for_onnx=for_onnx).split((1, 1, 1), dim=1)\n    ptj, rapj, phij = to_ptrapphim(xj, False, eps=None, for_onnx=for_onnx).split((1, 1, 1), dim=1)\n\n    delta = delta_r2(rapi, phii, rapj, phij).sqrt()\n    lndelta = torch.log(delta.clamp(min=eps))\n    if num_outputs == 1:\n        return lndelta\n\n    if num_outputs > 1:\n        ptmin = ((pti <= ptj) * pti + (pti > ptj) * ptj) if for_onnx else torch.minimum(pti, ptj)\n        lnkt = torch.log((ptmin * delta).clamp(min=eps))\n        lnz = torch.log((ptmin / (pti + ptj).clamp(min=eps)).clamp(min=eps))\n        outputs = [lnkt, lnz, lndelta]\n\n    if num_outputs > 3:\n        xij = xi + xj\n        lnm2 = torch.log(to_m2(xij, eps=eps))\n        outputs.append(lnm2)\n\n    if num_outputs > 4:\n        lnds2 = torch.log(torch.clamp(-to_m2(xi - xj, eps=None), min=eps))\n        outputs.append(lnds2)\n\n    # the following features are not symmetric for (i, j)\n    if num_outputs > 5:\n        xj_boost = boost(xj, xij)\n        costheta = (p3_norm(xj_boost, eps=eps) * p3_norm(xij, eps=eps)).sum(dim=1, keepdim=True)\n        outputs.append(costheta)\n\n    if num_outputs > 6:\n        deltarap = rapi - rapj\n        deltaphi = delta_phi(phii, phij)\n        outputs += [deltarap, deltaphi]\n\n    assert (len(outputs) == num_outputs)\n    return torch.cat(outputs, dim=1)\n",
+ "to_m2_source": "def to_m2(x, eps=1e-8):\n    m2 = x[:, 3:4].square() - x[:, :3].square().sum(dim=1, keepdim=True)\n    if eps is not None:\n        m2 = m2.clamp(min=eps)\n    return m2\n",
+ "to_ptrapphim_source": "def to_ptrapphim(x, return_mass=True, eps=1e-8, for_onnx=False):\n    # x: (N, 4, ...), dim1 : (px, py, pz, E)\n    px, py, pz, energy = x.split((1, 1, 1, 1), dim=1)\n    pt = torch.sqrt(to_pt2(x, eps=eps))\n    # rapidity = 0.5 * torch.log((energy + pz) / (energy - pz))\n    rapidity = 0.5 * torch.log(1 + (2 * pz) / (energy - pz).clamp(min=1e-20))\n    phi = (atan2 if for_onnx else torch.atan2)(py, px)\n    if not return_mass:\n        return torch.cat((pt, rapidity, phi), dim=1)\n    else:\n        m = torch.sqrt(to_m2(x, eps=eps))\n        return torch.cat((pt, rapidity, phi, m), dim=1)\n",
+ "pair_embed_partial_lines": [
+  "self.pairwise_lv_fts = partial(pairwise_lv_fts, num_outputs=pairwise_lv_dim, eps=eps, for_onnx=for_onnx)"
+ ],
+ "eps": 1e-08,
+ "exact_split_daughters_median": {
+  "ln_kT": -18.42068099975586,
+  "ln_z": -0.6931471824645996,
+  "ln_delta": -18.42068099975586,
+  "ln_m2": -3.465735912322998
+ },
+ "exact_split_daughters_fraction_at_clamp": {
+  "ln_kT": 1.0,
+  "ln_z": 0.0,
+  "ln_delta": 1.0,
+  "ln_m2": 0.2909658193163863
+ },
+ "n_jets": 49999,
+ "n_split": 49999,
+ "min_delta_quantiles": {
+  "0": 7.188478321040748e-06,
+  "0.001": 8.573441729822662e-05,
+  "0.01": 0.00036705720238387583,
+  "0.05": 0.0008514450339134783,
+  "0.1": 0.0012487369123846293,
+  "0.25": 0.0021281405352056026,
+  "0.5": 0.003460455685853958,
+  "0.75": 0.005216726567596197,
+  "0.9": 0.007371774688363076
+ },
+ "n_jets_single_particle": 0,
+ "fraction_jets_min_delta_below": {
+  "0.0001": 0.00124002480049601,
+  "0.001": 0.06658133162663253,
+  "0.01": 0.9635792715854317
+ },
+ "n_pairs": 43592768,
+ "fraction_pairs_ln_delta_at_clamp": 0.0,
+ "n_pairs_at_clamp": 0
+}

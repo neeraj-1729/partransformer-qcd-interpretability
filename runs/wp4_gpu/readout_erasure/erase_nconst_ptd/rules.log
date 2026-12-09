@@ -1,0 +1,111 @@
+49999 evaluation jets, 1 excluded at 128 particles; base accuracy 0.7461
+
+== collinear_keep: R_ref (n_constituents) 0.06568
+  logits                   R 1.228e-01 [1.217e-01, 1.240e-01] floor 6.57e-04 -> unsafe-like
+  probe_mass               R 1.793e-01 [1.771e-01, 1.815e-01] floor 6.57e-04 -> unsafe-like
+  probe_sdmass             R 1.817e-01 [1.796e-01, 1.841e-01] floor 6.57e-04 -> unsafe-like
+  probe_width              R 1.958e-01 [1.933e-01, 1.984e-01] floor 6.57e-04 -> unsafe-like
+  probe_tau21              R 1.943e-01 [1.923e-01, 1.964e-01] floor 6.57e-04 -> unsafe-like
+  probe_tau32              R 2.475e-01 [2.441e-01, 2.509e-01] floor 6.57e-04 -> unsafe-like
+  probe_n_constituents     R 2.689e-01 [2.659e-01, 2.722e-01] floor 6.57e-04 -> unsafe-like
+  probe_ptd                R 3.150e-01 [3.109e-01, 3.190e-01] floor 6.57e-04 -> unsafe-like
+  probe_efp_mean           R 1.923e-01 [1.899e-01, 1.946e-01] floor 6.57e-04 -> unsafe-like
+  ref_mass                 R 1.428e-04 [1.389e-04, 1.467e-04] floor 6.57e-04 -> safe-like
+  ref_sdmass               R 2.244e-04 [2.165e-04, 2.326e-04] floor 6.57e-04 -> safe-like
+  ref_width                R 6.688e-06 [6.426e-06, 6.950e-06] floor 6.57e-04 -> safe-like
+  ref_tau2                 R 9.899e-06 [9.517e-06, 1.027e-05] floor 6.57e-04 -> safe-like
+  ref_tau3                 R 4.023e-05 [1.781e-05, 8.331e-05] floor 6.57e-04 -> safe-like
+  ref_tau21                R 1.409e-05 [1.336e-05, 1.499e-05] floor 6.57e-04 -> safe-like
+  ref_tau32                R 8.414e-05 [3.135e-05, 1.848e-04] floor 6.57e-04 -> safe-like
+  ref_n_constituents       R 6.568e-02 [6.568e-02, 6.568e-02] floor 6.57e-04 -> unsafe-like
+  ref_ptd                  R 4.213e-01 [4.180e-01, 4.244e-01] floor 6.57e-04 -> unsafe-like
+  ref_efp_median           R 4.810e-06 [4.621e-06, 4.991e-06] floor 6.57e-04 -> safe-like
+  ref_efp_mean             R 4.721e-06 [4.539e-06, 4.898e-06] floor 6.57e-04 -> safe-like
+
+== collinear_scale: R_ref (n_constituents) 0.06568
+  logits                   R 1.338e-01 [1.328e-01, 1.349e-01] floor 6.57e-04 -> unsafe-like
+  probe_mass               R 1.803e-01 [1.783e-01, 1.822e-01] floor 6.57e-04 -> unsafe-like
+  probe_sdmass             R 1.803e-01 [1.785e-01, 1.823e-01] floor 6.57e-04 -> unsafe-like
+  probe_width              R 1.948e-01 [1.926e-01, 1.970e-01] floor 6.57e-04 -> unsafe-like
+  probe_tau21              R 1.998e-01 [1.978e-01, 2.016e-01] floor 6.57e-04 -> unsafe-like
+  probe_tau32              R 2.417e-01 [2.391e-01, 2.444e-01] floor 6.57e-04 -> unsafe-like
+  probe_n_constituents     R 3.056e-01 [3.025e-01, 3.087e-01] floor 6.57e-04 -> unsafe-like
+  probe_ptd                R 3.314e-01 [3.279e-01, 3.350e-01] floor 6.57e-04 -> unsafe-like
+  probe_efp_mean           R 2.003e-01 [1.980e-01, 2.024e-01] floor 6.57e-04 -> unsafe-like
+  ref_mass                 R 0.000e+00 [0.000e+00, 0.000e+00] floor 6.57e-04 -> safe-like
+  ref_sdmass               R 0.000e+00 [0.000e+00, 0.000e+00] floor 6.57e-04 -> safe-like
+  ref_width                R 8.608e-17 [8.439e-17, 8.771e-17] floor 6.57e-04 -> safe-like
+  ref_tau2                 R 9.465e-17 [9.289e-17, 9.641e-17] floor 6.57e-04 -> safe-like
+  ref_tau3                 R 1.047e-16 [1.029e-16, 1.067e-16] floor 6.57e-04 -> safe-like
+  ref_tau21                R 1.388e-16 [1.366e-16, 1.409e-16] floor 6.57e-04 -> safe-like
+  ref_tau32                R 2.215e-16 [2.180e-16, 2.247e-16] floor 6.57e-04 -> safe-like
+  ref_n_constituents       R 6.568e-02 [6.568e-02, 6.568e-02] floor 6.57e-04 -> unsafe-like
+  ref_ptd                  R 4.213e-01 [4.180e-01, 4.244e-01] floor 6.57e-04 -> unsafe-like
+  ref_efp_median           R 1.588e-16 [1.571e-16, 1.614e-16] floor 6.57e-04 -> safe-like
+  ref_efp_mean             R 1.638e-16 [1.621e-16, 1.658e-16] floor 6.57e-04 -> safe-like
+
+== soft_massless: R_ref (n_constituents) 0.06568
+  logits                   R 1.940e-01 [1.932e-01, 1.948e-01] floor 6.57e-04 slope -0.36 [-0.36, -0.36] -> unsafe-like
+  probe_mass               R 3.821e-01 [3.795e-01, 3.847e-01] floor 6.57e-04 slope -0.42 [-0.42, -0.42] -> unsafe-like
+  probe_sdmass             R 2.677e-01 [2.657e-01, 2.697e-01] floor 6.57e-04 slope -0.34 [-0.34, -0.33] -> unsafe-like
+  probe_width              R 2.924e-01 [2.901e-01, 2.945e-01] floor 6.57e-04 slope -0.37 [-0.37, -0.37] -> unsafe-like
+  probe_tau21              R 3.252e-01 [3.228e-01, 3.277e-01] floor 6.57e-04 slope -0.39 [-0.39, -0.39] -> unsafe-like
+  probe_tau32              R 3.771e-01 [3.741e-01, 3.800e-01] floor 6.57e-04 slope -0.35 [-0.35, -0.35] -> unsafe-like
+  probe_n_constituents     R 7.963e-01 [7.914e-01, 8.010e-01] floor 6.57e-04 slope -0.45 [-0.46, -0.45] -> unsafe-like
+  probe_ptd                R 5.568e-01 [5.528e-01, 5.609e-01] floor 6.57e-04 slope -0.41 [-0.41, -0.41] -> unsafe-like
+  probe_efp_mean           R 3.425e-01 [3.402e-01, 3.449e-01] floor 6.57e-04 slope -0.39 [-0.39, -0.38] -> unsafe-like
+  ref_mass                 R 1.692e-04 [1.679e-04, 1.706e-04] floor 6.57e-04 slope 1.00 [1.00, 1.00] -> safe-like
+  ref_sdmass               R 3.020e-05 [2.611e-05, 3.532e-05] floor 6.57e-04 slope 1.11 [1.07, 1.15] -> safe-like
+  ref_width                R 5.823e-05 [5.789e-05, 5.859e-05] floor 6.57e-04 slope 1.00 [1.00, 1.00] -> safe-like
+  ref_tau2                 R 1.316e-04 [1.113e-04, 1.626e-04] floor 6.57e-04 slope 1.00 [0.95, 1.03] -> safe-like
+  ref_tau3                 R 3.057e-04 [2.690e-04, 3.495e-04] floor 6.57e-04 slope 0.97 [0.94, 1.00] -> safe-like
+  ref_tau21                R 1.824e-04 [1.386e-04, 2.414e-04] floor 6.57e-04 slope 1.01 [0.95, 1.07] -> safe-like
+  ref_tau32                R 5.986e-04 [4.846e-04, 7.242e-04] floor 6.57e-04 slope 0.96 [0.92, 1.00] -> safe-like
+  ref_n_constituents       R 6.568e-02 [6.568e-02, 6.568e-02] floor 6.57e-04 slope 0.00 [-0.00, 0.00] -> unsafe-like
+  ref_ptd                  R 2.622e-05 [2.611e-05, 2.632e-05] floor 6.57e-04 slope 1.00 [1.00, 1.00] -> safe-like
+  ref_efp_median           R 3.199e-04 [3.025e-04, 3.405e-04] floor 6.57e-04 slope 0.95 [0.94, 0.96] -> safe-like
+  ref_efp_mean             R 5.138e-04 [4.645e-04, 5.692e-04] floor 6.57e-04 slope 0.88 [0.86, 0.90] -> safe-like
+
+== soft_pion: R_ref (n_constituents) 0.06568
+  logits                   R 4.994e-02 [4.963e-02, 5.023e-02] floor 6.57e-04 slope -0.03 [-0.03, -0.03] -> unsafe-like
+  probe_mass               R 9.887e-02 [9.794e-02, 9.979e-02] floor 6.57e-04 slope -0.09 [-0.09, -0.09] -> unsafe-like
+  probe_sdmass             R 1.019e-01 [1.010e-01, 1.028e-01] floor 6.57e-04 slope -0.09 [-0.09, -0.09] -> unsafe-like
+  probe_width              R 1.017e-01 [1.009e-01, 1.026e-01] floor 6.57e-04 slope -0.09 [-0.10, -0.09] -> unsafe-like
+  probe_tau21              R 9.863e-02 [9.779e-02, 9.952e-02] floor 6.57e-04 slope -0.08 [-0.09, -0.08] -> unsafe-like
+  probe_tau32              R 9.937e-02 [9.843e-02, 1.002e-01] floor 6.57e-04 slope -0.01 [-0.01, -0.01] -> unsafe-like
+  probe_n_constituents     R 1.559e-01 [1.546e-01, 1.572e-01] floor 6.57e-04 slope -0.07 [-0.07, -0.06] -> unsafe-like
+  probe_ptd                R 1.474e-01 [1.460e-01, 1.488e-01] floor 6.57e-04 slope -0.09 [-0.09, -0.09] -> unsafe-like
+  probe_efp_mean           R 9.337e-02 [9.257e-02, 9.420e-02] floor 6.57e-04 slope -0.08 [-0.08, -0.08] -> unsafe-like
+  ref_mass                 R 2.937e-02 [2.922e-02, 2.952e-02] floor 6.57e-04 slope -0.09 [-0.09, -0.09] -> unsafe-like
+  ref_sdmass               R 3.320e-03 [3.213e-03, 3.441e-03] floor 6.57e-04 slope 0.12 [0.10, 0.14] -> undetermined
+  ref_width                R 6.664e-04 [6.589e-04, 6.742e-04] floor 6.57e-04 slope 0.47 [0.46, 0.47] -> undetermined
+  ref_tau2                 R 2.356e-03 [2.179e-03, 2.557e-03] floor 6.57e-04 slope 0.37 [0.35, 0.38] -> undetermined
+  ref_tau3                 R 5.290e-03 [5.037e-03, 5.572e-03] floor 6.57e-04 slope 0.35 [0.34, 0.36] -> undetermined
+  ref_tau21                R 5.076e-03 [4.670e-03, 5.518e-03] floor 6.57e-04 slope 0.28 [0.26, 0.30] -> undetermined
+  ref_tau32                R 1.542e-02 [1.465e-02, 1.619e-02] floor 6.57e-04 slope 0.25 [0.24, 0.26] -> undetermined
+  ref_n_constituents       R 6.568e-02 [6.568e-02, 6.568e-02] floor 6.57e-04 slope 0.00 [-0.00, 0.00] -> unsafe-like
+  ref_ptd                  R 2.622e-05 [2.611e-05, 2.632e-05] floor 6.57e-04 slope 1.00 [1.00, 1.00] -> safe-like
+  ref_efp_median           R 1.207e-03 [1.155e-03, 1.265e-03] floor 6.57e-04 slope 0.66 [0.65, 0.67] -> safe-like
+  ref_efp_mean             R 2.524e-03 [2.404e-03, 2.657e-03] floor 6.57e-04 slope 0.53 [0.52, 0.54] -> safe-like
+
+rule 1 (primary modes): PASSED; secondary modes: failed
+  ref_efp_median       collinear safe-like (want safe-like), soft safe-like (want safe-like)
+  ref_mass             collinear safe-like (want safe-like), soft safe-like (want safe-like)
+  ref_sdmass           collinear safe-like (want safe-like), soft safe-like (want safe-like)
+  ref_n_constituents   collinear unsafe-like (want unsafe-like), soft unsafe-like (want unsafe-like)
+  ref_ptd              collinear unsafe-like (want unsafe-like), soft safe-like (want safe-like)
+
+rule 2:
+  logits                 col unsafe-like  soft unsafe-like  | mass-sensitive col False soft False
+  probe_mass             col unsafe-like  soft unsafe-like  | observable col safe-like    soft safe-like    match col False soft False | mass-sensitive col False soft False
+  probe_sdmass           col unsafe-like  soft unsafe-like  | observable col safe-like    soft safe-like    match col False soft False | mass-sensitive col False soft False
+  probe_width            col unsafe-like  soft unsafe-like  | observable col safe-like    soft safe-like    match col False soft False | mass-sensitive col False soft False
+  probe_tau21            col unsafe-like  soft unsafe-like  | observable col safe-like    soft safe-like    match col False soft False | mass-sensitive col False soft False
+  probe_tau32            col unsafe-like  soft unsafe-like  | observable col safe-like    soft safe-like    match col False soft False | mass-sensitive col False soft False
+  probe_n_constituents   col unsafe-like  soft unsafe-like  | observable col unsafe-like  soft unsafe-like  match col True soft True | mass-sensitive col False soft False
+  probe_ptd              col unsafe-like  soft unsafe-like  | observable col unsafe-like  soft safe-like    match col True soft False | mass-sensitive col False soft False
+  probe_efp_mean         col unsafe-like  soft unsafe-like  | observable col safe-like    soft safe-like    match col False soft False | mass-sensitive col False soft False
+
+rule 3 (primary):
+
+rule 4 (primary):
